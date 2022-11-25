@@ -1,1 +1,5 @@
-Welcome to the look-and-feel-schets-je-ontwikkeling wiki!
+* [👁 Analyse](https://github.com/Trisjan/look-and-feel-schets-je-ontwikkeling/wiki/Inhoudsopgave)
+* [📝 Ontwerpen](https://github.com/Trisjan/look-and-feel-schets-je-ontwikkeling/wiki/Inhoudsopgave)
+* [🛠 Bouwen](https://github.com/Trisjan/look-and-feel-schets-je-ontwikkeling/wiki/Inhoudsopgave)
+* [📲 Integreren](https://github.com/Trisjan/look-and-feel-schets-je-ontwikkeling/wiki/Inhoudsopgave)
+* [💻 Testen](https://github.com/Trisjan/look-and-feel-schets-je-ontwikkeling/wiki/Inhoudsopgave)
